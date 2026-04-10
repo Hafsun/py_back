@@ -22,8 +22,7 @@ class SparkChat:
                 {
                     "type": "web_search",
                     "web_search": {
-                        "enable": True,
-                        "search_mode": "deep"
+                        "enable": False,
                     }
                 }
             ]
